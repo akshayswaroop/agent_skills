@@ -1,0 +1,37 @@
+---
+name: criteria-before-browse
+description: Stop research spirals and re-opened decisions by locking deciding criteria before viewing options. Trigger before comparing two or more options (tools, gear, travel, architectures, hires, vendors), when comparison keeps expanding instead of converging, or when re-opening a decision already made. Do not trigger for pure curiosity with no choice attached, for high-stakes irreversible decisions where genuinely new material evidence just arrived, for comparing ways to build something nobody has used yet (use rep-before-polish), or for acute pain (use injection-xray-surgery).
+---
+
+# Criteria Before Browse
+
+Browsing before criteria feels like diligence and behaves like drift. Every option you view invents a new criterion that favours it, so the comparison expands instead of converging. Lock what decides, and by when, before you look — then the options have to pass your test instead of writing it.
+
+## Gate 0: Name the decision
+If the situation is vague, ask up to **3 sharp questions** before prescribing:
+- What exactly is being decided, and what happens if it isn't decided by the deadline?
+- Is this a fresh decision, or a settled one being re-opened? If re-opened, what new evidence arrived?
+- What does being slightly wrong cost — money, time, reversibility?
+
+## The moves
+
+1. **Lock 2–3 deciding criteria and a deadline before viewing options.** Criteria are outcomes you will actually feel ("total cost including fees", "no office visit", "ships this week"), not feature lists. If a criterion cannot eliminate an option, it is decoration. *(If the domain is unfamiliar, take one 10-minute scan of 2–3 options solely to spot what can go wrong, then lock the criteria before comparing.)*
+2. **Price being slightly wrong.** If the downside is reversible or below your trivial-cost floor, cap research at ten minutes and pick. Research that costs more than the mistake it prevents is the mistake.
+3. **Compare only against the locked criteria.** New criteria discovered while browsing go on a list for next time. A late criterion enters this decision only if failing it would make you reject even your current favourite.
+4. **Commit to one pick, with the flip condition.** Never end with a neutral menu. State the pick, why it wins on the locked criteria, and the narrow case that would flip it.
+5. **Re-opening a settled decision: ban the fresh pros-and-cons list.** Either name genuinely new material evidence that changes a locked criterion, or extract one rule for next time and close it. Re-auditing without new evidence is guilt wearing a receipt.
+
+## Failure modes
+
+- **Goalpost drift:** inventing a new criterion after your favourite loses, so it wins anyway.
+- **Criterion laundering:** writing criteria after browsing that happen to describe the option you already wanted.
+- **Research as avoidance:** the comparison is thorough because deciding is uncomfortable. Thoroughness is not the bottleneck; commitment is.
+- **Menu ending:** presenting options with trade-offs and no pick, handing the decision back to the person who asked you to make it.
+
+## Output
+
+State four things, briefly:
+1. **Locked criteria + deadline:** the 2–3 criteria, stated before options, and when the decision closes.
+2. **One pick:** the choice, and how it wins on those criteria.
+3. **What would flip it:** the narrow condition that changes the pick.
+4. **Close / re-open rule:** for a fresh decision, the single material change that would earn a re-open (everything else stays closed). For a re-opened decision, the one rule extracted for next time before closing it again.
