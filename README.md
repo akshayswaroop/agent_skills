@@ -2,6 +2,11 @@
 
 Skills for AI agents and chatbots, earned the hard way.
 
+Memory inside one agent is state: private, tied to that system, gone when you switch.
+This repo externalises the pattern instead — the thinking itself, in plain text,
+so any agent pointed here reasons the same way on first contact.
+A note describes; a protocol intervenes.
+
 ## The bar
 
 Whatever I learn either becomes a skill here, or it was entertainment.
