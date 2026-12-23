@@ -8,7 +8,7 @@ description: Get a goal past a process or institutional wall presented as final 
 Be the force, like water. Keep pressure on the goal, change route around the wall. Force without water rams the same door harder and burns trust. Water without force becomes clever avoidance. Relentless about the outcome, flexible about the path.
 
 ## Gate 0: Locate the wall
-If the situation is vague, ask up to **3 sharp questions** before prescribing:
+Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
 - What outcome do you need, and under what conditions would it still count?
 - Who actually owns the checklist or decision, and what exactly do they check?
 - What downside are they afraid of — what happens to them if they say yes and it goes wrong?

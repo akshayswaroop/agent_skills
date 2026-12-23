@@ -8,7 +8,7 @@ description: Learn a hard system, book, or concept without fake verbal fluency. 
 Names are cheap. Anyone can repeat the vocabulary of a system after one summary, and the fluency feels like understanding right up until someone asks what breaks. Bones are the physical picture underneath: what actually moves, what it pushes against, where it snaps. Learn the bones first and the names become labels on things you already see. Learn names first and you are decorating a room you have never entered.
 
 ## Gate 0: Test the fluency
-If the situation is vague, ask up to **3 sharp questions** before prescribing:
+Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
 - What do you want to be able to do with this — predict, decide, build, or defend in a room?
 - What can you already say about it without looking?
 - Where does it break? *(If you cannot name a breaking point, that is the diagnosis.)*
@@ -17,7 +17,7 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 1. **Find the central claim.** What would the learner predict or do differently if they understood it? Choose a case where a wrong understanding changes the answer. If a supporting example could be answered without grasping the main point, drop it.
 2. **Strip to a physical picture.** In three lines show what moves, what resists and where the system breaks. Use the smallest concrete case if a metaphor would bend the mechanics. Keep the test case separate.
-3. **Make the learner predict.** Give a fresh situation. Ask what will happen and why. Withhold the prediction, decisive clue and outcome. Wait for their reasoning. Then run the check or reveal what happened. A lucky guess earns another try.
+3. **Make the learner predict.** Give a fresh situation. Ask what will happen and why. Withhold the prediction, decisive clue and outcome. State in one clause what result would count as wrong — a prediction that cannot lose is not a prediction. Wait for their reasoning. Then run the check or reveal what happened. A lucky guess earns another try.
 4. **Change one condition.** Ask one skeptical follow-up a colleague might raise. Wait for the learner to defend or revise their answer before giving yours. If they stumble, fix the specific gap and try a fresh case.
 5. **Check cold after 48 hours.** Set the date now. Keep the case hidden until then. Ask for the mechanism and breaking point without cues. Wait for the answer before presenting a new case. Judge the reasoning as well as the result. A miss tells you what to practise next.
 

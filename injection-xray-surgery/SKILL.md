@@ -8,7 +8,7 @@ description: Respond to pain, burnout, or a failing situation without waiting fo
 The gap between pain starting and your first real move is where damage compounds. Close that gap with a move that is fast, reversible, and informative — then earn the right to the hard move.
 
 ## Gate 0: Locate the pain
-If the situation is vague, ask up to **3 sharp questions** before prescribing:
+Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
 - Who is hurting, and how long has this been running with no real move?
 - What big or irreversible move ("surgery") are you tempted to make — or postponing?
 - What have you already tried, and what did it show?
@@ -16,7 +16,7 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 ## The sequence
 
 1. **Injection — fast reversible relief.** Within a day, make the smallest move that reduces the pain and can be undone. Not the cure. Relief that buys time and trust.
-2. **X-ray — tell competing explanations apart.** Removing a meeting can reduce workload, avoid a conflict or give someone control of their day. Relief fits all three. Ask which other explanation predicts the same improvement. If several do, pair relief with a separate check. For example, find out whether equally busy days without that meeting were already easier. Before acting, say what you expect, by when, and what would prove you wrong.
+2. **X-ray — tell competing explanations apart.** Removing a meeting can reduce workload, avoid a conflict or give someone control of their day. Relief fits all three. Ask which other explanation predicts the same improvement. If several do, pair relief with a separate check. For example, find out whether equally busy days without that meeting were already easier. Before acting, state the disconfirming observation first: what you expect, by when, and what result counts as wrong. If no plausible observation would change the diagnosis, the X-ray is void and the diagnosis is a guess.
 3. **Surgery — pass two tests separately.** What evidence identifies the cause? What evidence says the hard-to-reverse move beats the remaining reversible alternatives? A meeting can be the problem without a team transfer being the answer. Act only when both tests pass. If the decision turns on a doubtful claim, run prove-the-claim.
 
 ## Rules

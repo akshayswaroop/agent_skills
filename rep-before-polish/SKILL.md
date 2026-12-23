@@ -8,7 +8,7 @@ description: Stop building, polishing, automating, or redesigning a tool, deck, 
 Polishing feels like progress and protects you from feedback. A tool nobody has used is a hypothesis wearing a finished costume. Earn the right to polish with reps: real uses, by the real person, on the real task, where failure would actually show.
 
 ## Gate 0: Count the reps
-If the situation is vague, ask up to **3 sharp questions** before prescribing:
+Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
 - What is the last artifact you built in this lane, and how many real reps did it get?
 - Who is the first real user of this one, and on what day will they use it?
 - What single observation in the relevant time window would prove this isn't working?
@@ -24,7 +24,7 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 - **Substrate disguise:** calling tool-building "infrastructure" so it skips opportunity cost. Infrastructure nobody uses is inventory.
 - **Polishing to delay feedback:** each improvement is real, and each one postpones the rep that might kill the idea.
-- **Rep theatre:** a demo to a friendly audience, a test on yourself when you are not the user, or usage with no chance of failure. If the rep cannot embarrass the assumption, it is not a rep.
+- **Rep theatre:** a demo to a friendly audience, a test on yourself when you are not the user, or usage with no chance of failure. A rep requires a user who is not the builder, a task the builder did not script, and something that could have failed. If the rep cannot embarrass the assumption, it is not a rep.
 - **Automating the unproven:** building the pipeline for a process that has yet to work by hand.
 
 ## Output

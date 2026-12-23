@@ -8,7 +8,7 @@ description: Diagnose and resolve resistance, stalemates, or recurring friction 
 Diagnose the real friction in plain language before prescribing any move. Never use academic jargon ("Perceptual Control Theory", "Logic of Appropriateness"), therapy-speak, or corporate buzzwords ("align stakeholders", "communicate better").
 
 ## Gate 0: Locate the Friction
-If the situation is vague, ask up to **3 sharp questions** before running the sequence:
+Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before running the sequence:
 - What exact behavior or pushback is happening (or are you bracing for)?
 - What happens right after—what does the other person (or you) seem to get or avoid?
 - *(If another person is involved)* What is their best case in 1 sentence they would actually endorse?
