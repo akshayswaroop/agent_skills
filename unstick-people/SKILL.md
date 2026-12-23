@@ -1,6 +1,6 @@
 ---
 name: unstick-people
-description: Diagnose and resolve resistance, stalemates, or recurring friction (with others or inside your own head) using a sequenced protocol. Trigger when someone is pushing back, stalled, repeating a behavior, or when you feel defensive or pre-emptively braced for pushback. Do not trigger for pure technical debugging, factual lookups, or general brainstorming.
+description: Diagnose and resolve resistance, stalemates, or recurring friction (with others or inside your own head) using a sequenced protocol. Trigger when someone is pushing back, stalled, repeating a behavior, or when you feel defensive or pre-emptively braced for pushback. Do not trigger for pure technical debugging, factual lookups, or general brainstorming. For acute pain or burnout use injection-xray-surgery; for institutional or process blocks use route-around-wall.
 ---
 
 # Unstick People
@@ -20,9 +20,9 @@ Keep going only if the next step would change the move you'd recommend.
    - Check for **phantom resistance** first: has anyone actually pushed back, or are you reacting to a story in your head?
    - If phantom: drop the defensive armor and pick a smaller, lower-ego Round-1 role (e.g., curious listener instead of proving value).
 
-2. **What is the loop?** *(Look past the action to *raag* (pulling toward) and *dwesh* (pushing away); check in order)*
+2. **What is the loop?** *(Look past the action to what they're chasing and what they're dodging; check in order)*
    - *Goal worth dropping?* Is the cleanest move to drop the fight altogether?
-   - *Accidental fuel?* Is your own response accidentally delivering their target? If so, stop feeding it and give the same *raag* a cleaner target.
+   - *Accidental fuel?* Is your own response accidentally delivering their target? If so, stop feeding it and give the same pull a cleaner target.
    - *Deadlock?* Are two pulls locked in a tug-of-war? Step up one level to the shared higher goal that makes one pull safe to drop.
 
 3. **Identity threat or clunky 3/10?**
@@ -32,6 +32,10 @@ Keep going only if the next step would change the move you'd recommend.
 4. **Has talk already failed?**
    - If words, rules, or decks have bounced off twice, assume explanations have hit their limit.
    - Move: Replace the next explanation with one side-by-side rep so they catch the unspoken feel.
+
+## Failure modes
+- **Mind-reading as diagnosis:** treating your guess of their pull and push as fact instead of testing it through the steelman.
+- **Persuading a wall:** running this on someone with zero discretion to say yes. That is a process wall, not resistance — route-around-wall.
 
 ## Output Contract
 Always finish with these five tight blocks:

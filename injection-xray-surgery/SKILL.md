@@ -25,6 +25,8 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 - Never assign all the work to the person in pain. A first move that burdens the sufferer is not relief.
 - Name the judging date when you inject. An X-ray nobody reads is just a delay with better branding.
 - Cap the waiting. If the signal hasn't arrived by the stated date, escalate or decide with what you have — do not drift.
+- Every injection has a sunset. If the X-ray hasn't fired by the judging date, the injection expires or forces the surgery call. A temporary relief with no revert date quietly becomes permanent, and the rescuer still owns it four months later.
+- When the sufferer is you, the injection must subtract one commitment today. Never add a new habit, rubric, or tracker to a person already underwater — including yourself.
 
 ## Failure modes
 
