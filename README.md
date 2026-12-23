@@ -1,0 +1,29 @@
+# Agent skills
+
+Skills for AI agents and chatbots, earned the hard way.
+
+## The bar
+
+Whatever I learn either becomes a skill here, or it was entertainment.
+No third pile.
+
+A skill earns its place only when:
+
+- It changed a real decision, or survived a concrete scene where it had to work.
+- It stands alone for someone who never read the source. No source baggage, no jargon.
+- It says when to trigger and when not to.
+- Plain language first. If a line needs the original article to make sense, it does not ship.
+
+Skills that stop changing decisions get demoted or deleted.
+
+## Skills
+
+- **unstick-people** — diagnose and resolve resistance, stalemates, or recurring friction, with others or inside your own head, using a sequenced protocol.
+
+## How to use
+
+Each skill is a directory containing a `SKILL.md` file. Copy the directory into your agent's skills folder, or paste the body of `SKILL.md` into a plain chatbot, followed by what you want it to do.
+
+## License
+
+MIT
