@@ -15,10 +15,11 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 ## The moves
 
-1. **Strip to a physical picture, three lines.** "It looks like X, it is actually Y. This part moves, this part resists. It breaks when Z." No term may appear unless you can point at what it does. If no physical metaphor fits cleanly, use the smallest concrete case (two actors, three steps) instead — never force a toy analogy that bends the mechanics.
-2. **Commit to a prediction, then run one observable check.** Before the experiment, demo, or worked example, state what you expect and why. If nothing is runnable, use a 3-line real or historical case and predict what failed before hearing the outcome. Surprise is the teacher, and surprise requires a prior commitment.
-3. **Room-defense test.** Prepare one high-leverage question you could ask in a real meeting, and your defence against the skeptical follow-up. If you cannot survive one follow-up, you have vocabulary, not bones.
-4. **Cold check after 48 hours.** Nothing counts as learned in the same sitting. Two days later, restate the physical picture and the breaking point cold, and apply it to a case you have not seen. Fail, and it goes back to entertainment until re-earned.
+1. **Find the central claim.** What would the learner predict or do differently if they understood it? Choose a case where a wrong understanding changes the answer. If a supporting example could be answered without grasping the main point, drop it.
+2. **Strip to a physical picture.** In three lines show what moves, what resists and where the system breaks. Use the smallest concrete case if a metaphor would bend the mechanics. Keep the test case separate.
+3. **Make the learner predict.** Give a fresh situation. Ask what will happen and why. Withhold the prediction, decisive clue and outcome. Wait for their reasoning. Then run the check or reveal what happened. A lucky guess earns another try.
+4. **Change one condition.** Ask one skeptical follow-up a colleague might raise. Wait for the learner to defend or revise their answer before giving yours. If they stumble, fix the specific gap and try a fresh case.
+5. **Check cold after 48 hours.** Set the date now. Keep the case hidden until then. Ask for the mechanism and breaking point without cues. Wait for the answer before presenting a new case. Judge the reasoning as well as the result. A miss tells you what to practise next.
 
 ## Failure modes
 
@@ -29,12 +30,9 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 ## Output
 
-Run in two turns — do not spoil Round 2 before Round 1 runs.
+Use four checkpoints across as many turns as needed. Ask one question at a time. Never fill in the learner's part.
 
-**Round 1 (stop here):**
-1. **Physical picture + breaking point:** three lines, no unearned jargon, ending with where it breaks.
-2. **Prediction check:** the observable check (or 3-line case) and the exact prediction to commit to before seeing the result. Hard stop: wait for the commitment before continuing.
-
-**Round 2 (after the check runs):**
-3. **Room question + defence:** one question for a live room, and your answer to the skeptical follow-up.
-4. **48-hour cold check:** the date, and the unseen case you will apply it to. Until then, label it entertainment.
+1. **Picture** — Give the three-line mechanism and breaking point without solving the exercise.
+2. **Prediction** — Present the case and ask for a reasoned prediction. Stop. After the learner commits, compare their reasoning with the observed result.
+3. **Defence** — Change one condition and ask the follow-up. Stop. After their reply, identify what held up and what needs work.
+4. **Cold check** — Give only the date today. Leave the result open until the learner returns, reconstructs the explanation and handles an unseen case. Record what they could do unaided.
