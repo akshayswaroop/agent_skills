@@ -23,6 +23,7 @@ Skills that stop changing decisions get demoted or deleted.
 - **route-around-wall** — get a goal past a process or institutional wall: separate goal from route, shrink the blast radius until a yes is cheap, test before paying.
 - **rep-before-polish** — stop building or polishing before the ugly version has real-world reps: count the last artifact's reps, test the riskiest human assumption today, set the kill rule first.
 - **criteria-before-browse** — stop research spirals and re-opened decisions: lock deciding criteria and a deadline before viewing options, commit to one pick with its flip condition.
+- **bones-before-names** — learn hard systems without fake verbal fluency: physical picture and breaking point first, prediction before input, cold check after 48 hours.
 
 ## How to use
 
