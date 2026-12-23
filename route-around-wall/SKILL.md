@@ -5,14 +5,15 @@ description: Get a goal past a process or institutional wall presented as final 
 
 # Route Around the Wall
 
-Be the force, like water. Keep pressure on the goal, change route around the wall. Force without water rams the same door harder and burns trust. Water without force becomes clever avoidance. Relentless about the outcome, flexible about the path.
+Keep the goal fixed and change the route. If you still cannot say what result counts, use shape-before-build first.
 
 ## Gate 0: Locate the wall
-The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
+All answers are required. Ask for missing answers and wait. Never invent them.
 - What outcome do you need, and under what conditions would it still count?
 - Who actually owns the checklist or decision, and what exactly do they check?
-- What downside are they afraid of — what happens to them if they say yes and it goes wrong?
-- What harm does this wall prevent? If you wouldn't show your route to the wall's owner, don't take it.
+- What harm does this wall prevent, including the cost to whoever says yes?
+
+If you wouldn't show your route to the wall's owner, don't take it.
 
 ## The moves
 

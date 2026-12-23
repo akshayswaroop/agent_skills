@@ -5,19 +5,18 @@ description: Stop research spirals and re-opened decisions by locking deciding c
 
 # Criteria Before Browse
 
-Browsing before criteria feels like diligence and behaves like drift. Every option you view invents a new criterion that favours it, so the comparison expands instead of converging. Lock what decides, and by when, before you look — then the options have to pass your test instead of writing it.
+Every option can suggest a criterion that favours it. Decide what matters first. If the outcome itself is unclear, use shape-before-build.
 
 ## Gate 0: Name the decision
-The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
-- What exactly is being decided, and what happens if it isn't decided by the deadline?
-- Is this a fresh decision, or a settled one being re-opened? If re-opened, what new evidence arrived?
+All answers are required. Ask for missing answers and wait. Never invent them.
+- What decision is due, and what happens if you miss the deadline? For a settled choice, include the new evidence.
 - What does being slightly wrong cost — money, time, reversibility? State the trivial-cost floor as a number.
-- Which option do you already want? Name it, then require one criterion that could make it lose.
+- Which option, if any, do you already favour? Require one criterion that could make it lose.
 
 ## The moves
 
 1. **Lock 2–3 deciding criteria and a deadline before viewing options.** Criteria are outcomes you will actually feel ("total cost including fees", "no office visit", "ships this week"), not feature lists. Separate must-pass conditions from preferences that rank survivors. Include keeping what you have, waiting or buying nothing where feasible. What improvement would justify switching? *(If the domain is unfamiliar, take one 10-minute scan of 2–3 options solely to spot what can go wrong, then lock the criteria before comparing.)*
-2. **Price being slightly wrong.** If the total cost of being wrong, including undoing it, is trivial, cap research at ten minutes and pick. Research that costs more than the mistake it prevents is the mistake.
+2. **Price being slightly wrong.** If the total cost of being wrong, including undoing it, falls below your stated limit, cap research at ten minutes and decide among eligible options. Research that costs more than the mistake it prevents is the mistake.
 3. **Compare only against the locked criteria.** Admit a late criterion only if you would reject any option that fails it, decided before checking who fails. Apply it to every option, including the current arrangement. Say what it changed. Park the rest. A late criterion may only eliminate, never save.
 4. **Commit to one decision.** A failed requirement knocks an option out. Unknown is not a pass. If one missing fact could reverse the pick, use prove-the-claim before doing more research. Rejecting every candidate counts. If none qualifies and you must act, state which constraint needs a decision and who can change it.
 5. **Re-opening a settled decision: ban the fresh pros-and-cons list.** Either name genuinely new material evidence that changes the result under the locked criteria, or extract one rule for next time and close it. Re-auditing without new evidence is guilt wearing a receipt.

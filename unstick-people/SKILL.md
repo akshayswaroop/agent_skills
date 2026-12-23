@@ -1,16 +1,16 @@
 ---
 name: unstick-people
-description: Diagnose and resolve resistance, stalemates, or recurring friction (with others or inside your own head) using a sequenced protocol. Trigger when someone is pushing back, stalled, repeating a behavior, or when you feel defensive or pre-emptively braced for pushback. Do not trigger for pure technical debugging, factual lookups, or general brainstorming. For acute pain or burnout use injection-xray-surgery; for someone with no authority to say yes use route-around-wall. If refusal exposes a doubtful assumption about the product, use rep-before-polish.
+description: Use for recurring friction, resistance or a defensive reaction, including your own. Skip debugging, lookups and brainstorming. Route acute pain to injection-xray-surgery, missing authority to route-around-wall and doubts about product use to rep-before-polish.
 ---
 
 # Unstick People
 
-Diagnose the real friction in plain language before prescribing any move. Never use academic jargon ("Perceptual Control Theory", "Logic of Appropriateness"), therapy-speak, or corporate buzzwords ("align stakeholders", "communicate better").
+Use plain language. If a target rewards the behaviour, use test-the-target before trying to change the person.
 
 ## Gate 0: Locate the Friction
-The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
+All answers are required. Ask for missing answers and wait. Never invent them.
 - What exact behavior or pushback is happening (or are you bracing for)?
-- What happens right after—what does the other person (or you) seem to get or avoid?
+- What happened just before and after it, and what changed on the next attempt?
 - *(If another person is involved)* What is their best case in 1 sentence they would actually endorse?
 
 ## Diagnostic Sequence (Run in Order)
@@ -19,6 +19,7 @@ Stop when another step would not change your advice. Always check for a reason y
 1. **Whose head is the friction in?**
    - Check for **phantom resistance** first: has anyone actually pushed back, or are you reacting to a story in your head?
    - If phantom: drop the defensive armor and pick a smaller, lower-ego Round-1 role (e.g., curious listener instead of proving value).
+   - For a change of tool or direction, check what got easier afterwards and whether the original work resumed. Novelty alone proves nothing.
    - Separate observations from guesses. Give one other explanation that fits the behavior but calls for a different move. What would you see next if it were true? If you cannot tell yet, make the next interaction a test.
 
 2. **What is the loop?** *(Look past the action to what they're chasing and what they're dodging; check in order)*

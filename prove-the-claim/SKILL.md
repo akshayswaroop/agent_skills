@@ -7,7 +7,7 @@ description: Use before someone relies on a claim like "done", "works", "availab
 
 The warehouse marked an order dispatched. The parcel is still on the loading dock. Both can be true. What would let you tell a customer it's on the way?
 
-If you're deciding what to build next, use rep-before-polish. If you're choosing between options, use criteria-before-browse. Come here only when the decision turns on whether a particular claim is true. Return to that decision as soon as you've checked it.
+For a test of real use, start with rep-before-polish. For a choice, start with criteria-before-browse. Use this skill when a factual claim could change the decision. Return once checked. If a number is accurate but rewarding it could distort behaviour, use test-the-target. If you're deciding how far to let someone work before checking, use delegate-by-review-cost.
 
 ## Gate 0
 

@@ -5,10 +5,10 @@ description: Stop building, polishing, automating, or redesigning a tool, deck, 
 
 # Rep Before Polish
 
-Polishing feels like progress and protects you from feedback. A tool nobody has used is a hypothesis wearing a finished costume. Earn the right to polish with reps: real uses, by the real person, on the real task, where failure would actually show.
+A real use puts the riskiest assumption in danger. If you cannot say what problem the tool should solve, use shape-before-build first.
 
 ## Gate 0: Count the reps
-The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
+All answers are required. Ask for missing answers and wait. Never invent them.
 - What is the last artifact you built in this lane, and how many real reps did it get?
 - Who is the first real user of this one, and on what day will they use it?
 - What single observation in the relevant time window would prove this isn't working?
@@ -24,7 +24,7 @@ The answers below are required. If one is missing, name it and ask. Never answer
 
 - **Substrate disguise:** calling tool-building "infrastructure" so it skips opportunity cost. Infrastructure nobody uses is inventory.
 - **Polishing to delay feedback:** each improvement is real, and each one postpones the rep that might kill the idea.
-- **Rep theatre:** a demo to a friendly audience, a test on yourself when you are not the user, or usage with no chance of failure. A rep requires a user who is not the builder, a task the builder did not script, and something that could have failed. If you are the only intended user, a rep is a real task you would have done anyway, where the tool could have failed. If the rep cannot embarrass the assumption, it is not a rep.
+- **Rep theatre:** A friendly demo counts for nothing. Watch someone other than the builder attempt a real, unscripted task that could fail. For a personal tool, use a task you would have done anyway. Count what changed in the task, not time spent with the tool.
 - **Automating the unproven:** building the pipeline for a process that has yet to work by hand.
 
 ## Output
