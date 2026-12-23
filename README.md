@@ -19,6 +19,8 @@ Skills that stop changing decisions get demoted or deleted.
 ## Skills
 
 - **unstick-people** — diagnose and resolve resistance, stalemates, or recurring friction, with others or inside your own head, using a sequenced protocol.
+- **injection-xray-surgery** — respond to acute pain, burnout, or a failing situation: fast reversible relief that tests the diagnosis, hard-to-reverse moves only after the evidence.
+- **route-around-wall** — get a goal past a process or institutional wall: separate goal from route, shrink the blast radius until a yes is cheap, test before paying.
 
 ## How to use
 
