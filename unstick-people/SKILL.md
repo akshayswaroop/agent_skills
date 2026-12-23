@@ -22,7 +22,7 @@ Stop when another step would not change your advice. Always check for a reason y
    - Separate observations from guesses. Give one other explanation that fits the behavior but calls for a different move. What would you see next if it were true? If you cannot tell yet, make the next interaction a test.
 
 2. **What is the loop?** *(Look past the action to what they're chasing and what they're dodging; check in order)*
-   - *Goal worth dropping?* Is the cleanest move to drop the fight altogether?
+   - *Goal worth dropping?* Is the cleanest move to drop the fight altogether? Drop it only if you would also drop it on a good day.
    - *Accidental fuel?* Is your own response accidentally delivering their target? If so, stop feeding it and give the same pull a cleaner target.
    - *Deadlock?* Are two pulls locked in a tug-of-war? Step up one level to the shared higher goal that makes one pull safe to drop.
 

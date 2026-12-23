@@ -11,7 +11,8 @@ Browsing before criteria feels like diligence and behaves like drift. Every opti
 Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
 - What exactly is being decided, and what happens if it isn't decided by the deadline?
 - Is this a fresh decision, or a settled one being re-opened? If re-opened, what new evidence arrived?
-- What does being slightly wrong cost — money, time, reversibility?
+- What does being slightly wrong cost — money, time, reversibility? State the trivial-cost floor as a number.
+- Which option do you already want? Name it, then require one criterion that could make it lose.
 
 ## The moves
 

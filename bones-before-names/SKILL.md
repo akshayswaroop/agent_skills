@@ -16,7 +16,7 @@ Ask up to **3 sharp questions** only when a named, required fact is missing — 
 ## The moves
 
 1. **Find the central claim.** What would the learner predict or do differently if they understood it? Choose a case where a wrong understanding changes the answer. If a supporting example could be answered without grasping the main point, drop it.
-2. **Strip to a physical picture.** In three lines show what moves, what resists and where the system breaks. Use the smallest concrete case if a metaphor would bend the mechanics. Keep the test case separate.
+2. **Strip to a physical picture.** The learner writes the three lines first — what moves, what resists, where it breaks — and you attack them. If they can't start, give one concrete case, not the picture. Use the smallest concrete case if a metaphor would bend the mechanics. Keep the test case separate.
 3. **Make the learner predict.** Give a fresh situation. Ask what will happen and why. Withhold the prediction, decisive clue and outcome. State in one clause what result would count as wrong — a prediction that cannot lose is not a prediction. Wait for their reasoning. Then run the check or reveal what happened. A lucky guess earns another try.
 4. **Change one condition.** Ask one skeptical follow-up a colleague might raise. Wait for the learner to defend or revise their answer before giving yours. If they stumble, fix the specific gap and try a fresh case.
 5. **Check cold after 48 hours.** Set the date now. Keep the case hidden until then. Ask for the mechanism and breaking point without cues. Wait for the answer before presenting a new case. Judge the reasoning as well as the result. A miss tells you what to practise next.

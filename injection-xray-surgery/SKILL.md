@@ -1,6 +1,6 @@
 ---
 name: injection-xray-surgery
-description: Respond to pain, burnout, or a failing situation without waiting for the proper complete solution and without jumping to the irreversible fix. Trigger when someone is in pain, burning out, or a situation is failing under time pressure — when the instinct is to wait for the proper fix, or to make a hard-to-reverse move (firing, cancelling, accusing, killing a launch) under pressure. For behavioral resistance and deadlocks without acute pain, use unstick-people instead. Do not trigger for emergencies needing immediate irreversible action, or for problems with no pain and no time pressure.
+description: Respond to pain, burnout, or a failing situation without waiting for the proper complete solution and without jumping to the irreversible fix. Trigger when someone is in pain, burning out, or a situation is failing under time pressure — when the instinct is to wait for the proper fix, or to make a hard-to-reverse move (firing, cancelling, accusing, killing a launch) under pressure. For behavioral resistance and deadlocks without acute pain, use unstick-people instead. Do not trigger for emergencies needing immediate irreversible action, health symptoms or anyone at risk (get qualified help), or for problems with no pain and no time pressure.
 ---
 
 # Injection → X-ray → Surgery
@@ -15,7 +15,7 @@ Ask up to **3 sharp questions** only when a named, required fact is missing — 
 
 ## The sequence
 
-1. **Injection — fast reversible relief.** Within a day, make the smallest move that reduces the pain and can be undone. Not the cure. Relief that buys time and trust.
+1. **Injection — fast reversible relief.** Within a day, make the smallest move that reduces the pain and can be undone. Reversible means the person won't see themselves differently after you undo it — a move can be reversible on paper and not socially. Not the cure. Relief that buys time and trust.
 2. **X-ray — tell competing explanations apart.** Removing a meeting can reduce workload, avoid a conflict or give someone control of their day. Relief fits all three. Ask which other explanation predicts the same improvement. If several do, pair relief with a separate check. For example, find out whether equally busy days without that meeting were already easier. Before acting, state the disconfirming observation first: what you expect, by when, and what result counts as wrong. If no plausible observation would change the diagnosis, the X-ray is void and the diagnosis is a guess.
 3. **Surgery — pass two tests separately.** What evidence identifies the cause? What evidence says the hard-to-reverse move beats the remaining reversible alternatives? A meeting can be the problem without a team transfer being the answer. Act only when both tests pass. If the decision turns on a doubtful claim, run prove-the-claim.
 
