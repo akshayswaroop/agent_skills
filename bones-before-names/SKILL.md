@@ -8,7 +8,7 @@ description: Learn a hard system, book, or concept without fake verbal fluency. 
 Names are cheap. Anyone can repeat the vocabulary of a system after one summary, and the fluency feels like understanding right up until someone asks what breaks. Bones are the physical picture underneath: what actually moves, what it pushes against, where it snaps. Learn the bones first and the names become labels on things you already see. Learn names first and you are decorating a room you have never entered.
 
 ## Gate 0: Test the fluency
-Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
+The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
 - What do you want to be able to do with this — predict, decide, build, or defend in a room?
 - What can you already say about it without looking?
 - Where does it break? *(If you cannot name a breaking point, that is the diagnosis.)*

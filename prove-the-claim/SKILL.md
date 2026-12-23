@@ -17,7 +17,7 @@ Use what you already know. Ask only what's missing.
 - What exact thing must be true for that move to make sense?
 - How could everything you checked be true and that thing still be false?
 
-If you cannot name a plausible gap that changes the move, stop. Don't turn every answer into an audit.
+First say what you actually checked and how it differs from the claim. If you still cannot name a plausible gap that changes the move, stop. Don't turn every answer into an audit.
 
 ## The moves
 

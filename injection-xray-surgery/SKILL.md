@@ -8,7 +8,7 @@ description: Respond to pain, burnout, or a failing situation without waiting fo
 The gap between pain starting and your first real move is where damage compounds. Close that gap with a move that is fast, reversible, and informative — then earn the right to the hard move.
 
 ## Gate 0: Locate the pain
-Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before prescribing:
+The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
 - Who is hurting, and how long has this been running with no real move?
 - What big or irreversible move ("surgery") are you tempted to make — or postponing?
 - What have you already tried, and what did it show?

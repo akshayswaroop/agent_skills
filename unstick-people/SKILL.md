@@ -1,6 +1,6 @@
 ---
 name: unstick-people
-description: Diagnose and resolve resistance, stalemates, or recurring friction (with others or inside your own head) using a sequenced protocol. Trigger when someone is pushing back, stalled, repeating a behavior, or when you feel defensive or pre-emptively braced for pushback. Do not trigger for pure technical debugging, factual lookups, or general brainstorming. For acute pain or burnout use injection-xray-surgery; for a decision they cannot make use route-around-wall. If refusal exposes a doubtful assumption about the product, use rep-before-polish.
+description: Diagnose and resolve resistance, stalemates, or recurring friction (with others or inside your own head) using a sequenced protocol. Trigger when someone is pushing back, stalled, repeating a behavior, or when you feel defensive or pre-emptively braced for pushback. Do not trigger for pure technical debugging, factual lookups, or general brainstorming. For acute pain or burnout use injection-xray-surgery; for someone with no authority to say yes use route-around-wall. If refusal exposes a doubtful assumption about the product, use rep-before-polish.
 ---
 
 # Unstick People
@@ -8,7 +8,7 @@ description: Diagnose and resolve resistance, stalemates, or recurring friction 
 Diagnose the real friction in plain language before prescribing any move. Never use academic jargon ("Perceptual Control Theory", "Logic of Appropriateness"), therapy-speak, or corporate buzzwords ("align stakeholders", "communicate better").
 
 ## Gate 0: Locate the Friction
-Ask up to **3 sharp questions** only when a named, required fact is missing — and say which fact. No named fact, no questions; run the protocol before running the sequence:
+The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
 - What exact behavior or pushback is happening (or are you bracing for)?
 - What happens right after—what does the other person (or you) seem to get or avoid?
 - *(If another person is involved)* What is their best case in 1 sentence they would actually endorse?
