@@ -5,10 +5,10 @@ description: Learn a hard system, book, or concept without fake verbal fluency. 
 
 # Bones Before Names
 
-Names are cheap. Anyone can repeat the vocabulary of a system after one summary, and the fluency feels like understanding right up until someone asks what breaks. Bones are the physical picture underneath: what actually moves, what it pushes against, where it snaps. Learn the bones first and the names become labels on things you already see. Learn names first and you are decorating a room you have never entered.
+A term earns its place when you can point to what it does. A learner can repeat a definition and still miss the moment to use it.
 
 ## Gate 0: Test the fluency
-The answers below are required. If one is missing, name it and ask. Never answer it for the user. If all are present, go to the moves:
+All answers are required. Ask for missing answers and wait. Never invent them.
 - What do you want to be able to do with this — predict, decide, build, or defend in a room?
 - What can you already say about it without looking?
 - Where does it break? *(If you cannot name a breaking point, that is the diagnosis.)*
@@ -19,7 +19,7 @@ The answers below are required. If one is missing, name it and ask. Never answer
 2. **Strip to a physical picture.** The learner writes the three lines first — what moves, what resists, where it breaks — and you attack them. If they can't start, give one concrete case, not the picture. Use the smallest concrete case if a metaphor would bend the mechanics. Keep the test case separate.
 3. **Make the learner predict.** Give a fresh situation. Ask what will happen and why. Withhold the prediction, decisive clue and outcome. State in one clause what result would count as wrong — a prediction that cannot lose is not a prediction. Wait for their reasoning. Then run the check or reveal what happened. A lucky guess earns another try.
 4. **Change one condition.** Ask one skeptical follow-up a colleague might raise. Wait for the learner to defend or revise their answer before giving yours. If they stumble, fix the specific gap and try a fresh case.
-5. **Check cold after 48 hours.** Set the date now. Keep the case hidden until then. Ask for the mechanism and breaking point without cues. Wait for the answer before presenting a new case. Judge the reasoning as well as the result. A miss tells you what to practise next.
+5. **Check cold after 48 hours.** Set the date now. Keep the new case hidden. When the learner returns, present the case without naming the topic. Wait for a decision before asking them to reconstruct the mechanism and breaking point. A miss tells you what to practise next.
 
 ## Failure modes
 
@@ -32,7 +32,7 @@ The answers below are required. If one is missing, name it and ask. Never answer
 
 Use four checkpoints across as many turns as needed. Ask one question at a time. Never fill in the learner's part.
 
-1. **Picture** — Give the three-line mechanism and breaking point without solving the exercise.
+1. **Picture** — Ask for the learner's three lines and stop. Test their account before supplying any missing piece.
 2. **Prediction** — Present the case and ask for a reasoned prediction. Stop. After the learner commits, compare their reasoning with the observed result.
 3. **Defence** — Change one condition and ask the follow-up. Stop. After their reply, identify what held up and what needs work.
-4. **Cold check** — Give only the date today. Leave the result open until the learner returns, reconstructs the explanation and handles an unseen case. Record what they could do unaided.
+4. **Cold check** — Give only the date today. Later, record whether the learner recognised when to use the idea unaided and could explain why.

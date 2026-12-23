@@ -33,6 +33,9 @@ Start with what blocks the next move. Run one skill at a time. Switch only when 
 | A rule, queue or missing approval | [route-around-wall](route-around-wall/SKILL.md) | If somebody with discretion disagrees, try unstick-people. |
 | A defensive reaction or recurring disagreement | [unstick-people](unstick-people/SKILL.md) | If the objection exposes a doubtful assumption about use, try rep-before-polish. |
 | You're improving something before you know who will use it | [rep-before-polish](rep-before-polish/SKILL.md) | If you need to choose how to run today's test, use criteria-before-browse. |
+| A proposed solution hides an unresolved decision about scope or cost | [shape-before-build](shape-before-build/SKILL.md) | When the promise is clear, use rep-before-polish if actual use is uncertain. |
+| You're unsure how far someone can work before you need to look again | [delegate-by-review-cost](delegate-by-review-cost/SKILL.md) | If the handoff exposes an unresolved promise, return to shape-before-build. |
+| A target could reward behaviour that hurts the intended result | [test-the-target](test-the-target/SKILL.md) | If the number itself is in doubt, use prove-the-claim. |
 | The shortlist keeps growing or a settled choice keeps reopening | [criteria-before-browse](criteria-before-browse/SKILL.md) | If one fact would change the pick, use prove-the-claim. |
 | You can explain the words but can't predict what breaks | [bones-before-names](bones-before-names/SKILL.md) | When you can predict a fresh case, attempt the task. |
 | Your evidence could be right and your conclusion still wrong | [prove-the-claim](prove-the-claim/SKILL.md) | Once you've checked or narrowed the claim, return to the decision. |
