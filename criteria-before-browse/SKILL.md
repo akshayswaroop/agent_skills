@@ -15,11 +15,11 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 ## The moves
 
-1. **Lock 2–3 deciding criteria and a deadline before viewing options.** Criteria are outcomes you will actually feel ("total cost including fees", "no office visit", "ships this week"), not feature lists. If a criterion cannot eliminate an option, it is decoration. *(If the domain is unfamiliar, take one 10-minute scan of 2–3 options solely to spot what can go wrong, then lock the criteria before comparing.)*
-2. **Price being slightly wrong.** If the downside is reversible or below your trivial-cost floor, cap research at ten minutes and pick. Research that costs more than the mistake it prevents is the mistake.
-3. **Compare only against the locked criteria.** New criteria discovered while browsing go on a list for next time. A late criterion enters this decision only if failing it would make you reject even your current favourite.
-4. **Commit to one pick, with the flip condition.** Never end with a neutral menu. State the pick, why it wins on the locked criteria, and the narrow case that would flip it.
-5. **Re-opening a settled decision: ban the fresh pros-and-cons list.** Either name genuinely new material evidence that changes a locked criterion, or extract one rule for next time and close it. Re-auditing without new evidence is guilt wearing a receipt.
+1. **Lock 2–3 deciding criteria and a deadline before viewing options.** Criteria are outcomes you will actually feel ("total cost including fees", "no office visit", "ships this week"), not feature lists. Separate must-pass conditions from preferences that rank survivors. Include keeping what you have, waiting or buying nothing where feasible. What improvement would justify switching? *(If the domain is unfamiliar, take one 10-minute scan of 2–3 options solely to spot what can go wrong, then lock the criteria before comparing.)*
+2. **Price being slightly wrong.** If the total cost of being wrong, including undoing it, is trivial, cap research at ten minutes and pick. Research that costs more than the mistake it prevents is the mistake.
+3. **Compare only against the locked criteria.** Admit a late criterion only if you discover a concrete failure that threatens the original goal and would rule out even your favourite. Apply it to every option, including the current arrangement. Say what it changed. Park the rest.
+4. **Commit to one decision.** A failed requirement knocks an option out. Unknown is not a pass. If one missing fact could reverse the pick, use prove-the-claim before doing more research. Rejecting every candidate counts. If none qualifies and you must act, state which constraint needs a decision and who can change it.
+5. **Re-opening a settled decision: ban the fresh pros-and-cons list.** Either name genuinely new material evidence that changes the result under the locked criteria, or extract one rule for next time and close it. Re-auditing without new evidence is guilt wearing a receipt.
 
 ## Failure modes
 
@@ -32,6 +32,6 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 State four things, briefly:
 1. **Locked criteria + deadline:** the 2–3 criteria, stated before options, and when the decision closes.
-2. **One pick:** the choice, and how it wins on those criteria.
+2. **Decision:** what to do, including keeping the current arrangement or rejecting all candidates, and why.
 3. **What would flip it:** the narrow condition that changes the pick.
 4. **Close / re-open rule:** for a fresh decision, the single material change that would earn a re-open (everything else stays closed). For a re-opened decision, the one rule extracted for next time before closing it again.

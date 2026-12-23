@@ -5,7 +5,7 @@ description: Respond to pain, burnout, or a failing situation without waiting fo
 
 # Injection → X-ray → Surgery
 
-When a patient comes in acute pain, you give an injection before you treat the actual disease. The gap between pain starting and your first real move is where damage compounds. Close that gap with a move that is fast, reversible, and informative — then earn the right to the hard move.
+The gap between pain starting and your first real move is where damage compounds. Close that gap with a move that is fast, reversible, and informative — then earn the right to the hard move.
 
 ## Gate 0: Locate the pain
 If the situation is vague, ask up to **3 sharp questions** before prescribing:
@@ -16,17 +16,16 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 ## The sequence
 
 1. **Injection — fast reversible relief.** Within a day, make the smallest move that reduces the pain and can be undone. Not the cure. Relief that buys time and trust.
-2. **X-ray — design the relief to test the diagnosis, or pair it with one cheap check.** Sometimes relief itself is the test: taking a toxic meeting off someone's plate shows whether it was workload or deeper resentment. Sometimes it isn't: ibuprofen brings a fever down, it doesn't tell you if the bone is broken. Either way, before acting, state what result you expect, by when, and what result would prove your diagnosis wrong. Relief without information is coping, not treatment.
-3. **Surgery — the hard-to-reverse move, only after the X-ray.** Transferring a person, cancelling the class, accusing someone, killing the launch. If the X-ray cleared the diagnosis, do it cleanly. If it didn't, you just saved yourself the wrong surgery.
+2. **X-ray — tell competing explanations apart.** Removing a meeting can reduce workload, avoid a conflict or give someone control of their day. Relief fits all three. Ask which other explanation predicts the same improvement. If several do, pair relief with a separate check. For example, find out whether equally busy days without that meeting were already easier. Before acting, say what you expect, by when, and what would prove you wrong.
+3. **Surgery — pass two tests separately.** What evidence identifies the cause? What evidence says the hard-to-reverse move beats the remaining reversible alternatives? A meeting can be the problem without a team transfer being the answer. Act only when both tests pass. If the decision turns on a doubtful claim, run prove-the-claim.
 
 ## Rules
 
 - Speed is gated by reversibility. Fast and reversible: move now. Fast and irreversible: that is panic, not agency.
 - Never assign all the work to the person in pain. A first move that burdens the sufferer is not relief.
 - Name the judging date when you inject. An X-ray nobody reads is just a delay with better branding.
-- Cap the waiting. If the signal hasn't arrived by the stated date, escalate or decide with what you have — do not drift.
-- Every injection has a sunset. If the X-ray hasn't fired by the judging date, the injection expires or forces the surgery call. A temporary relief with no revert date quietly becomes permanent, and the rescuer still owns it four months later.
-- When the sufferer is you, the injection must subtract one commitment today. Never add a new habit, rubric, or tracker to a person already underwater — including yourself.
+- At the judging date, withdraw, extend, replace or make the relief permanent. Name the owner. An extension needs a reason, a fresh check and an end date. If evidence is missing, escalate the question. An expired test alone never justifies surgery.
+- When the sufferer is you, reduce today's burden. Subtract, delegate, pause or get help. Count the effort of maintaining the relief. A new tracker can make things worse.
 
 ## Failure modes
 
@@ -38,6 +37,6 @@ If the situation is vague, ask up to **3 sharp questions** before prescribing:
 
 State four things, briefly:
 1. **Injection:** the reversible move, today or tomorrow.
-2. **X-ray:** what it will show, the judging date, and what result changes the diagnosis.
-3. **Surgery held:** the irreversible move you are deliberately not making yet, and what evidence would trigger it.
+2. **X-ray:** what it will show, the judging date, what would change the diagnosis and who decides whether relief continues.
+3. **Surgery held:** the irreversible move you are deliberately not making yet, and what would establish both the cause and the advantage of this move.
 4. **Pain-latency check:** how long the pain has already been running with no real move. If that number embarrasses you, the injection is already late.

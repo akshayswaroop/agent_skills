@@ -19,16 +19,23 @@ A skill earns its place only when:
 - It says when to trigger and when not to.
 - Plain language first. If a line needs the original article to make sense, it does not ship.
 
-Skills that stop changing decisions get demoted or deleted.
+Writing a skill proves nothing. Before drafting it, write down the decision it changed or the scene it survived. Keep private details out of the repo.
 
-## Skills
+**Deletion test.** What did the last real use make you do, stop doing, or check that you would otherwise have missed? If you cannot say, put the skill on probation. If the next genuine use changes nothing either, merge or delete it.
 
-- **unstick-people** — diagnose and resolve resistance, stalemates, or recurring friction, with others or inside your own head, using a sequenced protocol.
-- **injection-xray-surgery** — respond to acute pain, burnout, or a failing situation: fast reversible relief that tests the diagnosis, hard-to-reverse moves only after the evidence.
-- **route-around-wall** — get a goal past a process or institutional wall: separate goal from route, shrink the blast radius until a yes is cheap, test before paying.
-- **rep-before-polish** — stop building or polishing before the ugly version has real-world reps: count the last artifact's reps, test the riskiest human assumption today, set the kill rule first.
-- **criteria-before-browse** — stop research spirals and re-opened decisions: lock deciding criteria and a deadline before viewing options, commit to one pick with its flip condition.
-- **bones-before-names** — learn hard systems without fake verbal fluency: physical picture and breaking point first, prediction before input, cold check after 48 hours.
+## Which skill first?
+
+Start with what blocks the next move. Run one skill at a time. Switch only when another skill would change what you do next. Carry the answer back without stacking output blocks.
+
+| What's in the way? | Start here | When to switch |
+| --- | --- | --- |
+| Damage keeps mounting while you deliberate | [injection-xray-surgery](injection-xray-surgery/SKILL.md) | Once the burden falls, tackle the remaining obstacle. |
+| A rule, queue or missing approval | [route-around-wall](route-around-wall/SKILL.md) | If somebody with discretion disagrees, try unstick-people. |
+| A defensive reaction or recurring disagreement | [unstick-people](unstick-people/SKILL.md) | If the objection exposes a doubtful assumption about use, try rep-before-polish. |
+| You're improving something before you know who will use it | [rep-before-polish](rep-before-polish/SKILL.md) | If you need to choose how to run today's test, use criteria-before-browse. |
+| The shortlist keeps growing or a settled choice keeps reopening | [criteria-before-browse](criteria-before-browse/SKILL.md) | If one fact would change the pick, use prove-the-claim. |
+| You can explain the words but can't predict what breaks | [bones-before-names](bones-before-names/SKILL.md) | When you can predict a fresh case, attempt the task. |
+| Your evidence could be right and your conclusion still wrong | [prove-the-claim](prove-the-claim/SKILL.md) | Once you've checked or narrowed the claim, return to the decision. |
 
 ## How to use
 
