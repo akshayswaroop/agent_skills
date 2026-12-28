@@ -21,6 +21,8 @@ A skill earns its place only when:
 
 Writing a skill proves nothing. Before drafting it, write down the decision it changed or the scene it survived. Keep private details out of the repo.
 
+**Skill evaluation.** Before claiming a skill adds value, run the same realistic tasks with and without it more than once. Inspect both arms equally. Drop or tighten checks the baseline always passes. Report the quality difference alongside time and token cost. A high score without a baseline is not evidence of lift.
+
 **Deletion test.** What did the last real use make you do, stop doing, or check that you would otherwise have missed? If you cannot say, put the skill on probation. If the next genuine use changes nothing either, merge or delete it.
 
 ## Which skill first?
@@ -36,6 +38,10 @@ Start with what blocks the next move. Run one skill at a time. Switch only when 
 | The shortlist keeps growing or a settled choice keeps reopening | [criteria-before-browse](criteria-before-browse/SKILL.md) | If one fact would change the pick, use prove-the-claim. |
 | You can explain the words but can't predict what breaks | [bones-before-names](bones-before-names/SKILL.md) | When you can predict a fresh case, attempt the task. |
 | Your evidence could be right and your conclusion still wrong | [prove-the-claim](prove-the-claim/SKILL.md) | Once you've checked or narrowed the claim, return to the decision. |
+
+## After commitment: delegate a reviewable unit
+
+When the decision is made and work is assigned to another agent, write “Done means…” before the prompt. Give context, deliverable, testable constraints and the check that will establish success. Size the unit around what a human can review in about ten minutes, not what an agent can produce. If practical, define the validator first; for parallel agents, share conventions rather than one another's drafts. Use executable checks for facts and independent review for judgment.
 
 ## How to use
 
