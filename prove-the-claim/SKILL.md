@@ -33,8 +33,6 @@ First say what you actually checked and how it differs from the claim. If you st
 
 ## Failure modes
 
-- **Borrowed authority.** If a take depends on a famous name, remove the name and identify what remains that someone can test or use. If nothing survives, cut the take or add what the source missed. Restore attribution wherever it is needed for evidence or credit.
-
 - **Checking the neighbour.** Right street, wrong entrance. Right order, wrong parcel.
 - **Moving the finish line.** You promised delivery. You reported dispatch.
 - **Declaring defeat early.** One failed route becomes “impossible.”
